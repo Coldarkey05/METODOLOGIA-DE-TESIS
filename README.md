@@ -55,10 +55,6 @@ El notebook 01 no forma parte de la regeneración por defecto: con conexión a i
 
 Las fechas y los hashes de cada descarga están en `data/raw/manifiesto_descargas.json`.
 
-## Licencia
-
-Pendiente de agregar el archivo `LICENSE`. Propuesta: código bajo MIT; datos derivados bajo CC BY 4.0, con atribución a las fuentes originales, cuyos datos conservan sus propias condiciones de uso.
-
 ## Cómo citar
 
 Ponce Vilavila, G. A. (2026). *Predicción de precios mensuales de venta al público de combustibles en el mercado peruano mediante un modelo híbrido de series temporales y aprendizaje automático* [Borrador de tesis]. Universidad Nacional del Altiplano. https://github.com/Coldarkey05/metodologia-de-tesis
