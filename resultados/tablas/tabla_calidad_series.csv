@@ -1,0 +1,6 @@
+combustible,meses_faltantes,racha_max_faltante,min_departamentos,mediana_departamentos,cumple
+diesel_b5_s50,0,0,18.0,22.0,True
+gasohol_premium,0,0,19.0,19.0,True
+gasohol_regular,0,0,19.0,19.0,True
+glp,0,0,24.0,24.0,True
+gnv,0,0,6.0,8.0,False

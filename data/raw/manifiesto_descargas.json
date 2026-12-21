@@ -1,0 +1,862 @@
+[
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Enero-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:41",
+    "bytes": 227358,
+    "sha256": "f10b53acffa3e0c70d11141f34127b28b003ef5e71b0682b4a8b95c285327562",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Febrero-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:42",
+    "bytes": 212856,
+    "sha256": "2d97de76216d9bc1f8a334c724151e60661ed7b5fad3bb014ac511e642083ae3",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Marzo-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:42",
+    "bytes": 212847,
+    "sha256": "789b7aa27eae53231bc1cb22dc7dd358c7593909320c041e96c43229b875bb8a",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Abril-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:43",
+    "bytes": 227456,
+    "sha256": "132d18cf0eb8d52cba06d3e80578325f7579dac2d9d98e2ca195d04f140e1cb6",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Mayo-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:44",
+    "bytes": 212172,
+    "sha256": "0388420e000f8d910ed154b505d2aeab13054c8641ded70af1ee9726c0c4bdea",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Junio-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:45",
+    "bytes": 226657,
+    "sha256": "7f95d26e0f0c5838e3839fe6233a8f6e21becb1708a8a34ea584d723baf29370",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Julio-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:45",
+    "bytes": 226684,
+    "sha256": "d14fcad5d60e60ee3f4098fa15050a73a9a12970201da5c5baf4606908e8d5c7",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Agosto-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:47",
+    "bytes": 226663,
+    "sha256": "02c20f45d8e9c3f4c369194f66f2b8fa1efd422d7890f53dbdedbd30fb5b66d5",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Setiembre-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:48",
+    "bytes": 226779,
+    "sha256": "e0ddea670bfe82924ff064a024e215973a01d2eff6be6af22ae22796d14fedc8",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Octubre-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:49",
+    "bytes": 226776,
+    "sha256": "4bc2027a39262468921b549ba5b5ddc4299386dce0cc16359f1f08cccf5b18f9",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Noviembre-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:50",
+    "bytes": 226611,
+    "sha256": "323549a208fc0780445f925b08a9363621190051d967245d2490099351d4028d",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2020-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2020/Reporte-Mensual-Precios-Diciembre-2020.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:51",
+    "bytes": 226727,
+    "sha256": "97df03875dd258f76771d25e17bc09b447b6b82c788728eac4f72c26ab6ed857",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Enero-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:51",
+    "bytes": 226682,
+    "sha256": "d690f8e47c331fe561566180967a3d63e217833f93f0ad1015422865685d6f1b",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Febrero-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:52",
+    "bytes": 226834,
+    "sha256": "66388249b2a52e04ae68180aaadaa5637ec7d6b226a8e0aa85d701fe9e80caf1",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Marzo-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:53",
+    "bytes": 212327,
+    "sha256": "936bcdeaeba1d7cea89c08dc8ea6c1076e8434d04f1061b8bd840fb53ba7bceb",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Abril-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:54",
+    "bytes": 212294,
+    "sha256": "4ac80b61f165c05088a2f39c36d1a375af9b60ea5fe314c82cee0beed12b7e14",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Mayo-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:54",
+    "bytes": 226801,
+    "sha256": "2dfc61eb969373a5b524b3658a9af967fe3a45b4686091b2b77177be37e67663",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Junio-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:55",
+    "bytes": 226832,
+    "sha256": "f6e7ace9806bff6c0eb3d1f16e2fc29995dd4df234dd78088256e7f2fbf3dc2a",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Julio-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:56",
+    "bytes": 110201,
+    "sha256": "7f839a3dfc668582559e823209d294d5776c31acfeaf74103b1e30f7da2c1d93",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Agosto-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:57",
+    "bytes": 110203,
+    "sha256": "ee975ddaf6781a9e8554badaf157d78d4786671dbe8165c9215c40f0397e42da",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Setiembre-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:58",
+    "bytes": 110997,
+    "sha256": "ba336b5aa19fec48843a32eb164ec623bc55eec2bd03c92754ec1cb55a332860",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Octubre-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:58",
+    "bytes": 110936,
+    "sha256": "9151006d35fd55e22203b66cec18120f66fe22366453522c2d2bfc82fda9215e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Noviembre-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:29:59",
+    "bytes": 111157,
+    "sha256": "eb1d1224ccfa9b9a71bdbe17998a268b21fbdb2d1505b3afa5b4868b35696fef",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2021-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2021/Reporte-Mensual-Precios-Diciembre-2021.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:00",
+    "bytes": 111140,
+    "sha256": "395ee5cda58cf7fa9c328dc1224dddc44e373e659901303f68af702965829296",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Enero-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:01",
+    "bytes": 110426,
+    "sha256": "59380450b5451fa7fcc8bb8ae481fdac037ff03edd27ca4533e3d5d97c67ad6d",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Febrero-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:01",
+    "bytes": 110022,
+    "sha256": "6628f86bb2ed183f07c0edb43c13aa5874366c4603427aa250102ea77fe8ee3e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Marzo-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:02",
+    "bytes": 108748,
+    "sha256": "3f9887af0519eb3df165cf166ef2e5b169de2a59bea242c3476b9d1827b7e473",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Abril-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:03",
+    "bytes": 108802,
+    "sha256": "ee3878a78b70b2be8de06f03615b6ae567a4fe3410b0466ddd13559c7991061e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Mayo-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:04",
+    "bytes": 108790,
+    "sha256": "39d4f761c2547c36bd92f50b4a5f48c62ecdfd40ef69360767bdea1e9f64666f",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Junio-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:05",
+    "bytes": 108699,
+    "sha256": "d2ff738458f3a24e6c0da6fbccccd1b4260126031ba0093e564a43478a56d210",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Julio-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:07",
+    "bytes": 108740,
+    "sha256": "34f4cdc0a7ea598c9397e612926ec7b11849315adc927963619ff90d472a9ec2",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Agosto-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:08",
+    "bytes": 108741,
+    "sha256": "7b09b6e1141b7ae6e34a72b0e9a1d39f1afdcf897eaf26ade7adbc8730bfa8a7",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Setiembre-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:30:09",
+    "bytes": 108824,
+    "sha256": "ab90677ccfdbf1d566177f3f063ed2aa41fde6f26dfe1698e4d74e8001895fed",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Noviembre-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:10",
+    "bytes": 108639,
+    "sha256": "e0a8a3f634a592edc6d0dbfb3e20ba932a06a22f15f1a1a314a6c28954cef773",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Diciembre-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:11",
+    "bytes": 108585,
+    "sha256": "abec461dff1b5c28a4e4aa8474d959fc9dc81447c8e0c798f67084b6806a1430",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Enero-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:12",
+    "bytes": 108639,
+    "sha256": "fc6c62dd6231ed0b91d1f28922122af1723f91f1701743b02a8c1747b53f6d18",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Febrero-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:12",
+    "bytes": 108650,
+    "sha256": "27c2a806461ac7bd924e7aed6b3353f566b6e68c869923a88ac2ed81406ef92f",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Marzo-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:13",
+    "bytes": 117260,
+    "sha256": "8901d026a02783028ed4a88711ac28a63e4ae5b2e57bf4ade368a415871189d7",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Abril-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:14",
+    "bytes": 117451,
+    "sha256": "88465d8dcb38bcfbff22e64f845e7f51def0ebc6ea8c0e5a70122da75776c84c",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Mayo-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:14",
+    "bytes": 117426,
+    "sha256": "bf46dd1e3ae351ae20e9934d6e013ada04ea54c0c573f4d09d6bd38d22e8fd81",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Junio-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:15",
+    "bytes": 117582,
+    "sha256": "ee1514bee5c3d5dd8233ee54aeb1751931549fa5596a193962aee1d386cf404f",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Julio-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:16",
+    "bytes": 127408,
+    "sha256": "1414434a2183fb36206e34583005d1106eec3ef9d2d057d20da3aa5f65e6b2d4",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Agosto-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:16",
+    "bytes": 127201,
+    "sha256": "4c58cf2a8cb515a021ded1ac71ad3a370edbef8d3410a7d03adf8605ba482f55",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Setiembre-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:17",
+    "bytes": 127515,
+    "sha256": "5e9bbe2c2d146ac6f0e517333fca1db90616bbf3c6392865b6beb69e59c7006a",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Octubre-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:17",
+    "bytes": 127510,
+    "sha256": "7dec2f95206f003d0929f73c10a3f0c9bafcf64aa49a54e50957dba7bccc1f93",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Noviembre-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:18",
+    "bytes": 127550,
+    "sha256": "b3bc9395ed84218f33db23d9266c0013c0692cf70276601bf931ed1dae591741",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2023-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2023/Reporte-Mensual-Precios-Diciembre-2023.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:19",
+    "bytes": 127526,
+    "sha256": "d82520ef32e5e02ea5296293b3b4827bbef657a1331d8dd2ad47c004ced4c7e6",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Enero-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:20",
+    "bytes": 111046,
+    "sha256": "1bf648527e24c28ea0a1c3cfe67c3a4f5016af4c3a46058d150da7f5e10c6e6f",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Febrero-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:21",
+    "bytes": 110915,
+    "sha256": "e41ad679b667d2daee5be4581e0ff20b44cfec4bba065631a1225802655c274a",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Marzo-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:22",
+    "bytes": 111028,
+    "sha256": "d782d272692d553a257be5991dd18f89e172b8e63afc34dfacc598f90b0bf29d",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Abril-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:22",
+    "bytes": 123131,
+    "sha256": "d5d3b1ed2fa18334851eef7c28c3d27d8771e3aa80cd5945df9b796b7c4c16d9",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Mayo-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:23",
+    "bytes": 127806,
+    "sha256": "ca4bbbb352ad2f2793ef6e6c509d8bba901126f06bb02c5a4ce99446d11ccd4a",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Junio-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:24",
+    "bytes": 127512,
+    "sha256": "53e0a20ff1f5ae34a102cfbb7a930dee76d7d06f2f08624c4d8f5f3321a5e779",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Julio-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:24",
+    "bytes": 122374,
+    "sha256": "c4a9ce3cc3e27970ce82fc198400fa2fb58c375fd5c4863bf118683303add75e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Agosto-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:25",
+    "bytes": 122260,
+    "sha256": "26afb3d426aff455150adefdee16f8b507b5ca4ab7b7f2f98babb6dcdc56f62f",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Setiembre-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:26",
+    "bytes": 123370,
+    "sha256": "9f87402b0fc1b93a56fe0dfe4d9307750c7686d05b8c742a70e64dcded217fc9",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Octubre-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:26",
+    "bytes": 123292,
+    "sha256": "e30b70d2f8a158194db605b77ed6facb8a5367a9cdc03433dafd24fa7ad833e4",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Noviembre-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:27",
+    "bytes": 123470,
+    "sha256": "6fa5692dc476662cd5c8c0816c541577c7033794c157c11e37f0c6676faa648d",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2024-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2024/Reporte-Mensual-Precios-Diciembre-2024.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:28",
+    "bytes": 122950,
+    "sha256": "617728f1a16726f5204c86afdd7696b1e43026ee3c57b27a9b7a0b39f9a9fe3d",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Enero-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:29",
+    "bytes": 123068,
+    "sha256": "35ff787527123198b816dcc58a80bf51d2172f2343927e254c1596bc06cbdf13",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Febrero-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:30",
+    "bytes": 123289,
+    "sha256": "2ebcd4b3f7c1f625ec6c64d4d8684ea0bfc1b524917ce4b4187a4f2fcac2df74",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Marzo-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:30",
+    "bytes": 123367,
+    "sha256": "abbf0aea6ef9e352487e7d91fb2e694db3c6405fef5dd972cb4bbb8c8c69ed6c",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Abril-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:31",
+    "bytes": 123535,
+    "sha256": "6057ce33a4683756d3681eff3de0c1140a3b4755ff82d229e1193583d6af1321",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Mayo-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:32",
+    "bytes": 123276,
+    "sha256": "7d11152642cce7a89993429001bc868cfe0b826f270216f64caccfb273304c00",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Junio-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:32",
+    "bytes": 123111,
+    "sha256": "7449c421ef0e39b8b5f9b6556459f3f4afbbd7f05a2dfc5bafcedc08fa3a1a93",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Julio-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:33",
+    "bytes": 123292,
+    "sha256": "7337f0898e6412fa15625e21f42241a9132ba24d52b6ab657a923923040bdeea",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Agosto-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:34",
+    "bytes": 123157,
+    "sha256": "9b43a401419713b47f056dba9eeca49acf4911afefb14244f18582d1f484458c",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Setiembre-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:34",
+    "bytes": 123839,
+    "sha256": "61cb68dfcdea2aa188a0ce9495796e3228ba8d67348aebdc492e8c42b107b16e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Octubre-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:35",
+    "bytes": 123360,
+    "sha256": "ccb7eaf8946be61d076391044188145a526240af07eae8a93000046a3ca9cc83",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Noviembre-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:36",
+    "bytes": 123366,
+    "sha256": "32cee6262d626ba23560c2ec652d05aeb24f5015cdb6d97482f137a7e087948b",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2025-12.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2025/Reporte-Mensual-Precios-Diciembre-2025.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:36",
+    "bytes": 113405,
+    "sha256": "06090441f3c64d19378b1069af5ee2b5c556f1cc2503c2c42b4b8737a09a6e01",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-01.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Enero-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:37",
+    "bytes": 123181,
+    "sha256": "0a1dc81c06a8a5df0b03f1e087d2d45af4765db713070f28a6d36504ec3ca7b1",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-02.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Febrero-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:38",
+    "bytes": 111354,
+    "sha256": "2c6056c41a249d54ea37d301de933b02c14c744c92893b54d6f7ed8a6984b868",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-03.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Marzo-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:38",
+    "bytes": 114238,
+    "sha256": "5330f026b5cc9fb33c85b6d751281e31e1152c3c018cb0af5f532b7e9056b0ec",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-04.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Abril-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:39",
+    "bytes": 113903,
+    "sha256": "42061ee986e9b097d09746a8bc02644ae47e925a224ca21b2bb9bb15fa8bcde8",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-05.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Mayo-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:39",
+    "bytes": 111977,
+    "sha256": "46dac21fc3ba379a078b59b2279b6cfe529d523eee291c01e1f2d7eac01de918",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-06.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Junio-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:40",
+    "bytes": 111655,
+    "sha256": "5e570ff6ee6e9719a17ab17936bf66d9f75df103711290a4e06e199f43b13620",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-07.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Julio-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:40",
+    "bytes": 111732,
+    "sha256": "1e6e9a6045947ed74d566e31d92fc980e26b40193b69e2738252c824148f3567",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-08.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Agosto-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:41",
+    "bytes": 204896,
+    "sha256": "061698633091892e0b9453da6ceba7c5d90bf2b17cb38c37bec529a549f7c21e",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-09.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Setiembre-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:42",
+    "bytes": 237403,
+    "sha256": "59041011d74bfa0357aa8625b7bdf572abfa9495ec7c23f923d4a79327e49259",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Octubre-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:42",
+    "bytes": 237145,
+    "sha256": "3e31feaab3c6b791f0d3fe124779ba23c2a0a7e2de0457e49ec28c6c672a57f4",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2026-11.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2026/Reporte-Mensual-Precios-Noviembre-2026.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:32:43",
+    "bytes": 222549,
+    "sha256": "ac3a577ee8c277a87e10f7287886405d8349761e7fe95954259d9eaac1ad0bfe",
+    "nota": ""
+  },
+  {
+    "fuente": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+    "archivo": "data/raw/osinergmin_reportes/reporte_precios_2022-10.pdf",
+    "url": "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/SCOP/SCOP-DOCS/2022/Reporte-Mensual-Precios-Octubre-2022.pdf",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:33:01",
+    "bytes": 108521,
+    "sha256": "8aace10ff95b6a0e6cdef24aff0cbe5a1a1587a9952529759c9acc0bd6ca8d4f",
+    "nota": ""
+  },
+  {
+    "fuente": "BCRP - BCRPData API",
+    "archivo": "data/raw/bcrp/PN01207PM_2020-01_2026-12.json",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01207PM/json/2020-1/2026-12",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:35:52",
+    "bytes": 4465,
+    "sha256": "4dcfedb857005d5873e00a41d75f92c52a554772c05491af3d6ed09c771df439",
+    "nota": ""
+  },
+  {
+    "fuente": "EIA - Europe Brent Spot Price FOB (mensual)",
+    "archivo": "data/raw/eia/RBRTEm.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEm.xls",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:35:56",
+    "bytes": 55296,
+    "sha256": "73eaa50ac2a20a05d13f3ce9c89a2f54f7f3967c82cb1e72fca7f6fabd3f8c59",
+    "nota": ""
+  },
+  {
+    "fuente": "Caldara & Iacoviello - GPR mensual",
+    "archivo": "data/raw/gpr/data_gpr_export.xls",
+    "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+    "origen": "automática",
+    "fecha_registro": "2026-12-10T09:36:12",
+    "bytes": 2720256,
+    "sha256": "78b4329f756fc51aed4f06371e78212aa27e05b5ed2ed4751d1a80eed1bf9c7d",
+    "nota": ""
+  }
+]

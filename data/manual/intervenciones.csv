@@ -1,0 +1,7 @@
+intervencion,productos,inicio,fin,tipo,fuente
+pandemia_covid,TODOS,2020-03,2020-06,pulso,"Inmovilización social obligatoria por COVID-19: D. S. N.° 044-2020-PCM (16/03/2020) al D. S. N.° 116-2020-PCM (30/06/2020)"
+exclusion_isc_2022,G_REGULAR;DIESEL,2022-04,2022-06,pulso,"Exoneración temporal del ISC (Apéndice III TUO IGV/ISC): D. S. N.° 068-2022-EF, vigente del 04/04/2022 al 30/06/2022 sin prórroga (no incluyó G_PREMIUM)"
+nomenclatura_regular_premium,G_REGULAR;G_PREMIUM,2023-05,,escalon,"Comercialización obligatoria exclusiva de Regular y Premium en grifos desde el 01/05/2023 tras marcha blanca del D. S. N.° 018-2022-EM (norma base D. S. N.° 014-2021-EM; inicio mayorista en 2023-01)"
+choque_medio_oriente_2026,TODOS,2026-03,,escalon,"Choque geopolítico de oferta iniciado el 26/02/2026 con impacto mensual pleno desde marzo 2026 (La República, 2026)"
+fepc_inclusion_diesel,DIESEL,2021-11,2023-05,pulso,"Reincorporación temporal del Diésel BX UV al FEPC: D. S. N.° 025-2021-EM (06/11/2021), prórrogas D. S. N.° 002, 007, 011, 017-2022-EM y D. S. N.° 005-2023-EM (convergencia de banda en mayo 2023)"
+fepc_inclusion_regular,G_REGULAR,2022-04,2023-04,pulso,"Incorporación temporal de Gasolinas/Gasoholes 84 y 90 (Regular) al FEPC: D. S. N.° 002-2022-EM (vigente 29/03/2022, efecto mensual desde abril), prórrogas D. S. N.° 007, 011, 017-2022-EM y D. S. N.° 005-2023-EM (convergencia en abril 2023; G_PREMIUM excluido)"

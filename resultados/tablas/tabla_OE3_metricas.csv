@@ -1,0 +1,85 @@
+modelo,h,n,MAE,RMSE,MAPE,MASE,combustible,modelo_nombre,rango_MASE
+hibrido,1,12,1.57331,2.15609,7.0058,4.08728,diesel_b5_s50,Híbrido SARIMA-XGBoost,4.0
+hibrido,2,12,2.97872,4.16793,12.87071,7.73837,diesel_b5_s50,Híbrido SARIMA-XGBoost,6.0
+hibrido,3,12,4.03106,5.1427,17.40223,10.47222,diesel_b5_s50,Híbrido SARIMA-XGBoost,6.0
+lgbm,1,12,1.6033,2.24132,7.12975,4.16518,diesel_b5_s50,LightGBM,5.0
+lgbm,2,12,2.77257,3.71504,12.12345,7.20283,diesel_b5_s50,LightGBM,4.0
+lgbm,3,12,3.08298,4.37147,13.43777,8.00922,diesel_b5_s50,LightGBM,1.0
+naive,1,12,1.4775,2.22459,6.58664,3.83837,diesel_b5_s50,Naive,3.0
+naive,2,12,2.62667,3.6654,11.42322,6.82378,diesel_b5_s50,Naive,2.0
+naive,3,12,3.13083,4.40004,13.5478,8.13354,diesel_b5_s50,Naive,2.0
+sarima,1,12,1.35872,2.10417,6.13439,3.52981,diesel_b5_s50,SARIMA,1.0
+sarima,2,12,2.70646,3.91243,11.82704,7.03107,diesel_b5_s50,SARIMA,3.0
+sarima,3,12,3.83437,4.87148,16.60153,9.96125,diesel_b5_s50,SARIMA,5.0
+sarimax,1,12,1.36978,2.07518,6.16381,3.55852,diesel_b5_s50,SARIMAX,2.0
+sarimax,2,12,2.60158,3.87505,11.39358,6.7586,diesel_b5_s50,SARIMAX,1.0
+sarimax,3,12,3.81291,4.86173,16.47527,9.9055,diesel_b5_s50,SARIMAX,4.0
+snaive,1,12,6.59583,7.60272,28.13498,17.13521,diesel_b5_s50,Seasonal naive,7.0
+snaive,2,12,6.59583,7.60272,28.13498,17.13521,diesel_b5_s50,Seasonal naive,7.0
+snaive,3,12,6.59583,7.60272,28.13498,17.13521,diesel_b5_s50,Seasonal naive,7.0
+xgb,1,12,1.6498,2.30042,7.31094,4.28598,diesel_b5_s50,XGBoost,6.0
+xgb,2,12,2.96322,3.86249,12.81209,7.6981,diesel_b5_s50,XGBoost,5.0
+xgb,3,12,3.24061,4.50471,14.08429,8.41873,diesel_b5_s50,XGBoost,3.0
+hibrido,1,12,1.14861,1.62837,5.50291,2.47202,gasohol_premium,Híbrido SARIMA-XGBoost,5.0
+hibrido,2,12,1.90101,2.77035,8.99372,4.09133,gasohol_premium,Híbrido SARIMA-XGBoost,3.0
+hibrido,3,12,2.88081,3.81437,13.38165,6.20006,gasohol_premium,Híbrido SARIMA-XGBoost,6.0
+lgbm,1,12,1.11554,1.50631,5.34086,2.40085,gasohol_premium,LightGBM,4.0
+lgbm,2,12,2.27234,2.95181,10.82201,4.8905,gasohol_premium,LightGBM,6.0
+lgbm,3,12,2.74974,3.60541,12.91885,5.91797,gasohol_premium,LightGBM,5.0
+naive,1,12,1.17458,1.61358,5.66347,2.52793,gasohol_premium,Naive,6.0
+naive,2,12,1.99958,2.684,9.5013,4.30348,gasohol_premium,Naive,4.0
+naive,3,12,2.38,3.31806,11.21451,5.12221,gasohol_premium,Naive,1.0
+sarima,1,12,1.06251,1.53622,5.07366,2.28672,gasohol_premium,SARIMA,2.0
+sarima,2,12,1.74849,2.56793,8.32391,3.76308,gasohol_premium,SARIMA,1.0
+sarima,3,12,2.6455,3.43756,12.4418,5.69363,gasohol_premium,SARIMA,3.0
+sarimax,1,12,1.06086,1.54377,5.08674,2.28316,gasohol_premium,SARIMAX,1.0
+sarimax,2,12,1.77505,2.5752,8.47327,3.82024,gasohol_premium,SARIMAX,2.0
+sarimax,3,12,2.64079,3.42185,12.42467,5.68348,gasohol_premium,SARIMAX,2.0
+snaive,1,12,4.56542,5.10667,21.4514,9.82565,gasohol_premium,Seasonal naive,7.0
+snaive,2,12,4.56542,5.10667,21.4514,9.82565,gasohol_premium,Seasonal naive,7.0
+snaive,3,12,4.56542,5.10667,21.4514,9.82565,gasohol_premium,Seasonal naive,7.0
+xgb,1,12,1.09504,1.48688,5.27553,2.35674,gasohol_premium,XGBoost,3.0
+xgb,2,12,2.20672,2.87672,10.48067,4.74928,gasohol_premium,XGBoost,5.0
+xgb,3,12,2.71256,3.58156,12.73669,5.83794,gasohol_premium,XGBoost,4.0
+hibrido,1,12,1.4795,1.95349,7.46128,3.48234,gasohol_regular,Híbrido SARIMA-XGBoost,6.0
+hibrido,2,12,1.8525,2.67405,9.19663,4.36028,gasohol_regular,Híbrido SARIMA-XGBoost,3.0
+hibrido,3,12,2.57404,3.49396,12.66845,6.0586,gasohol_regular,Híbrido SARIMA-XGBoost,5.0
+lgbm,1,12,1.18325,1.59956,6.00469,2.78504,gasohol_regular,LightGBM,4.0
+lgbm,2,12,2.2183,2.89291,11.06503,5.22129,gasohol_regular,LightGBM,6.0
+lgbm,3,12,2.58632,3.33964,12.90848,6.08751,gasohol_regular,LightGBM,6.0
+naive,1,12,1.14083,1.5854,5.8085,2.68522,gasohol_regular,Naive,3.0
+naive,2,12,1.93167,2.55854,9.68819,4.54663,gasohol_regular,Naive,4.0
+naive,3,12,2.21583,3.11728,11.10203,5.21548,gasohol_regular,Naive,1.0
+sarima,1,12,0.97705,1.49997,5.02876,2.29971,gasohol_regular,SARIMA,2.0
+sarima,2,12,1.66874,2.46468,8.40912,3.92777,gasohol_regular,SARIMA,2.0
+sarima,3,12,2.29722,3.18977,11.47319,5.40705,gasohol_regular,SARIMA,2.0
+sarimax,1,12,0.97446,1.52008,5.0469,2.29363,gasohol_regular,SARIMAX,1.0
+sarimax,2,12,1.62737,2.41886,8.20551,3.83038,gasohol_regular,SARIMAX,1.0
+sarimax,3,12,2.30562,3.18718,11.47231,5.42681,gasohol_regular,SARIMAX,3.0
+snaive,1,12,4.41292,4.96251,22.06955,10.38682,gasohol_regular,Seasonal naive,7.0
+snaive,2,12,4.41292,4.96251,22.06955,10.38682,gasohol_regular,Seasonal naive,7.0
+snaive,3,12,4.41292,4.96251,22.06955,10.38682,gasohol_regular,Seasonal naive,7.0
+xgb,1,12,1.19256,1.59677,6.04088,2.80697,gasohol_regular,XGBoost,5.0
+xgb,2,12,2.18066,2.88069,10.8835,5.13269,gasohol_regular,XGBoost,5.0
+xgb,3,12,2.56066,3.35655,12.74802,6.02711,gasohol_regular,XGBoost,4.0
+hibrido,1,12,0.49293,0.78094,5.65414,2.62194,glp,Híbrido SARIMA-XGBoost,6.0
+hibrido,2,12,0.69912,1.04418,7.98553,3.71871,glp,Híbrido SARIMA-XGBoost,6.0
+hibrido,3,12,0.86491,1.15932,10.10202,4.60054,glp,Híbrido SARIMA-XGBoost,6.0
+lgbm,1,12,0.39261,0.67431,4.50127,2.08835,glp,LightGBM,2.0
+lgbm,2,12,0.65273,0.85163,7.57408,3.47193,glp,LightGBM,4.0
+lgbm,3,12,0.66804,0.79915,7.90879,3.55334,glp,LightGBM,1.0
+naive,1,12,0.34125,0.6771,3.82032,1.81514,glp,Naive,1.0
+naive,2,12,0.51625,0.84938,5.90909,2.74598,glp,Naive,1.0
+naive,3,12,0.67833,0.94202,7.94948,3.60812,glp,Naive,2.0
+sarima,1,12,0.42791,0.76915,4.8749,2.27609,glp,SARIMA,3.0
+sarima,2,12,0.60003,1.00265,6.84011,3.19162,glp,SARIMA,2.0
+sarima,3,12,0.78458,1.09651,9.17446,4.17323,glp,SARIMA,4.0
+sarimax,1,12,0.4873,0.80348,5.56308,2.59198,glp,SARIMAX,5.0
+sarimax,2,12,0.65958,1.00746,7.5483,3.50837,glp,SARIMAX,5.0
+sarimax,3,12,0.79191,1.09765,9.26668,4.21224,glp,SARIMAX,5.0
+snaive,1,12,0.89708,1.04468,10.92527,4.77167,glp,Seasonal naive,7.0
+snaive,2,12,0.89708,1.04468,10.92527,4.77167,glp,Seasonal naive,7.0
+snaive,3,12,0.89708,1.04468,10.92527,4.77167,glp,Seasonal naive,7.0
+xgb,1,12,0.46112,0.718,5.26483,2.45275,glp,XGBoost,4.0
+xgb,2,12,0.60179,0.89484,6.92142,3.201,glp,XGBoost,3.0
+xgb,3,12,0.764,1.08635,8.90029,4.06377,glp,XGBoost,3.0

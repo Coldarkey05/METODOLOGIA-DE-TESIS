@@ -1,0 +1,17 @@
+{
+  "fecha_inicio": "2020-01",
+  "fecha_fin": "2026-11",
+  "n_meses": 83,
+  "fuente_brent": "EIA (RBRTEm.xls)",
+  "fuente_precios": "Osinergmin - Reporte de Precios Mensuales (SCOP)",
+  "agregacion_nacional": "mediana de precios promedio departamentales",
+  "umbral_departamentos": 10,
+  "meses_sin_reporte": [],
+  "combustibles_que_cumplen": [
+    "diesel_b5_s50",
+    "gasohol_premium",
+    "gasohol_regular",
+    "glp"
+  ],
+  "generado": "2026-12-10T09:49:36"
+}

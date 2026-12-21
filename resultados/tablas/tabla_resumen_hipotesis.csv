@@ -1,0 +1,4 @@
+hipotesis,combinaciones_respaldadas,combinaciones_evaluadas
+"H1 (C3 mejor que C0, DM p < 0,05)",0,24
+"H2 (A1 y A3 mejores que A0, DM p < 0,05)",2,48
+"H3 (híbrido con menor MASE y significativo vs. todos, Holm)",0,12

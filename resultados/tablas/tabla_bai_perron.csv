@@ -1,0 +1,9 @@
+combustible,serie,n_quiebres_BIC,inicio_de_regimen,h_min_meses
+Diésel B5 S-50 UV,niveles,3,"2021-09, 2024-09, 2025-12",12
+Diésel B5 S-50 UV,primera diferencia,0,,12
+Gasohol Premium,niveles,5,"2021-03, 2022-03, 2023-03, 2024-10, 2025-12",12
+Gasohol Premium,primera diferencia,0,,12
+Gasohol Regular,niveles,5,"2021-03, 2022-03, 2023-03, 2024-10, 2025-12",12
+Gasohol Regular,primera diferencia,0,,12
+GLP vehicular,niveles,2,"2021-07, 2023-04",12
+GLP vehicular,primera diferencia,0,,12

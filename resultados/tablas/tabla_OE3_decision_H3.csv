@@ -1,0 +1,13 @@
+combustible,h,mejor_modelo,hibrido_menor_MASE,todas_significativas_Holm,H3_respaldada
+Diésel B5 S-50 UV,1,SARIMA,False,False,False
+Diésel B5 S-50 UV,2,SARIMAX,False,False,False
+Diésel B5 S-50 UV,3,LightGBM,False,False,False
+Gasohol Premium,1,SARIMAX,False,False,False
+Gasohol Premium,2,SARIMA,False,False,False
+Gasohol Premium,3,Naive,False,False,False
+Gasohol Regular,1,SARIMAX,False,False,False
+Gasohol Regular,2,SARIMAX,False,False,False
+Gasohol Regular,3,Naive,False,False,False
+GLP vehicular,1,Naive,False,False,False
+GLP vehicular,2,Naive,False,False,False
+GLP vehicular,3,LightGBM,False,False,False

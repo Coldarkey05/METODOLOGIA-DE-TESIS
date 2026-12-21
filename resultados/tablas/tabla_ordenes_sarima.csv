@@ -1,0 +1,5 @@
+combustible,"orden (p,d,q)","orden estacional (P,D,Q,s)",AIC,Ljung-Box superado
+Diésel B5 S-50 UV,"(1, 1, 0)","(0, 0, 0, 0)",80.47623001879553,True
+Gasohol Premium,"(1, 1, 2)","(0, 0, 0, 0)",102.92094810070647,True
+Gasohol Regular,"(2, 1, 2)","(0, 0, 0, 0)",99.54776877625628,True
+GLP vehicular,"(1, 1, 0)","(0, 0, 0, 0)",19.038185761728954,True

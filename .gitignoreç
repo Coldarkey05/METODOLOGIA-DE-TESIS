@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints temporales de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datos y resultados (descomenta estas líneas si son archivos muy pesados o privados que no quieres subir a GitHub)
+# data/
+# resultados/
+
+# Variables de entorno y credenciales (por seguridad)
+.env
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

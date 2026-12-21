@@ -1,0 +1,25 @@
+h,modelo_A,modelo_B,n,DM,DM_HLN,p_valor,combustible,familia,H1_respaldada
+1,sarimax_C3,sarima,12,0.20895,0.20006,0.57746,diesel_b5_s50,lineal,False
+2,sarimax_C3,sarima,12,-1.50819,-1.31817,0.10712,diesel_b5_s50,lineal,False
+3,sarimax_C3,sarima,12,-0.51053,-0.40361,0.34712,diesel_b5_s50,lineal,False
+1,sarimax_C3,sarima,12,-1.13568,-1.08733,0.15007,gasohol_premium,lineal,False
+2,sarimax_C3,sarima,12,3.85589,3.37008,0.99687,gasohol_premium,lineal,False
+3,sarimax_C3,sarima,12,2.3324,1.84392,0.95386,gasohol_premium,lineal,False
+1,sarimax_C3,sarima,12,-0.54665,-0.52338,0.30555,gasohol_regular,lineal,False
+2,sarimax_C3,sarima,12,-0.21654,-0.18925,0.42667,gasohol_regular,lineal,False
+3,sarimax_C3,sarima,12,-0.1509,-0.1193,0.4536,gasohol_regular,lineal,False
+1,sarimax_C3,sarima,12,1.5223,1.45749,0.91353,glp,lineal,False
+2,sarimax_C3,sarima,12,1.35862,1.18744,0.86997,glp,lineal,False
+3,sarimax_C3,sarima,12,1.79544,1.41942,0.90826,glp,lineal,False
+1,xgb_C3,xgb_C0,12,1.38471,1.32576,0.8941,diesel_b5_s50,no lineal (XGBoost),False
+2,xgb_C3,xgb_C0,12,1.41261,1.23463,0.87865,diesel_b5_s50,no lineal (XGBoost),False
+3,xgb_C3,xgb_C0,12,-1.29589,-1.02449,0.1638,diesel_b5_s50,no lineal (XGBoost),False
+1,xgb_C3,xgb_C0,12,-0.39002,-0.37341,0.35797,gasohol_premium,no lineal (XGBoost),False
+2,xgb_C3,xgb_C0,12,0.65205,0.5699,0.7099,gasohol_premium,no lineal (XGBoost),False
+3,xgb_C3,xgb_C0,12,1.12327,0.88803,0.80323,gasohol_premium,no lineal (XGBoost),False
+1,xgb_C3,xgb_C0,12,0.3572,0.342,0.6306,gasohol_regular,no lineal (XGBoost),False
+2,xgb_C3,xgb_C0,12,1.31868,1.15254,0.86323,gasohol_regular,no lineal (XGBoost),False
+3,xgb_C3,xgb_C0,12,0.62137,0.49124,0.68354,gasohol_regular,no lineal (XGBoost),False
+1,xgb_C3,xgb_C0,12,1.96114,1.87765,0.95641,glp,no lineal (XGBoost),False
+2,xgb_C3,xgb_C0,12,0.553,0.48332,0.68083,glp,no lineal (XGBoost),False
+3,xgb_C3,xgb_C0,12,1.98846,1.57201,0.92788,glp,no lineal (XGBoost),False
