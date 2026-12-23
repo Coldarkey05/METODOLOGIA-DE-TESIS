@@ -1,0 +1,51 @@
+archivo,variable,descripcion,tipo,unidad,valores_permitidos,codigo_faltante
+data/interim/osinergmin_precios_departamentales.csv,mes,Mes del reporte de Osinergmin,fecha (texto AAAA-MM),mes,2020-01 a 2026-11,no aplica (siempre presente)
+data/interim/osinergmin_precios_departamentales.csv,departamento,Departamento del reporte,categórica,—,24 departamentos en mayúsculas sin tildes,no aplica
+data/interim/osinergmin_precios_departamentales.csv,producto,Combustible,categórica,—,diesel_b5_s50; gasohol_regular; gasohol_premium; glp; gnv,no aplica
+data/interim/osinergmin_precios_departamentales.csv,precio,Precio promedio de venta al público del departamento,numérica continua,S/ por galón (GNV: S/ por m³),1.20 a 27.55 (observado); > 0,fila ausente: el departamento no tuvo precio ese mes (no se imputa)
+data/interim/osinergmin_precios_departamentales.csv,glp_convertido_de_litro,"Indica si el precio del GLP venía en S/ por litro y se convirtió a S/ por galón (×3,785411784)",lógica,—,True; False,no aplica
+data/interim/osinergmin_precios_nacionales_largo.csv,mediana,Mediana de los precios departamentales (serie nacional usada en la tesis),numérica continua,S/ por galón,1.82 a 26.16 (observado),vacío si no hubo reporte
+data/interim/osinergmin_precios_nacionales_largo.csv,media,Media de los precios departamentales (análisis de sensibilidad),numérica continua,S/ por galón,1.81 a 26.09 (observado),vacío si no hubo reporte
+data/interim/osinergmin_precios_nacionales_largo.csv,n_departamentos,Número de departamentos con precio ese mes,entera,departamentos,6 a 24; umbral de suficiencia ≥ 10,no aplica
+data/processed/exogenas.csv,tc_interbancario,"Tipo de cambio interbancario promedio mensual, serie BCRP PN01207PM",numérica continua,S/ por US$,3.328 a 4.108 (observado),vacío (no hubo)
+data/processed/exogenas.csv,brent_usd_bbl,"Precio spot del crudo Brent FOB, promedio mensual (EIA, RBRTE)",numérica continua,US$ por barril,18.38 a 123.93 (observado),vacío (no hubo)
+data/processed/exogenas.csv,GPR,Índice de riesgo geopolítico de Caldara e Iacoviello (2022),numérica continua,índice (1985–2019 = 100),58.4 a 330.2 (observado),vacío (no hubo)
+data/processed/exogenas.csv,GPRT,Subíndice de amenazas geopolíticas,numérica continua,índice,64.0 a 403.7 (observado),vacío
+data/processed/exogenas.csv,GPRA,Subíndice de actos geopolíticos,numérica continua,índice,28.5 a 450.4 (observado),vacío
+data/processed/exogenas.csv,brent_pen_gal,Brent en soles por galón = brent_usd_bbl × tc_interbancario / 42,numérica continua,S/ por galón,1.49 a 10.95 (observado),vacío
+data/processed/series_mediana.csv,diesel_b5_s50,Precio nacional mensual (mediana departamental) de diesel_b5_s50,numérica continua,S/ por galón,10.97 a 26.16 (observado),vacío; 0 meses imputados en las cuatro series
+data/processed/series_mediana.csv,gasohol_premium,Precio nacional mensual (mediana departamental) de gasohol_premium,numérica continua,S/ por galón,12.74 a 25.80 (observado),vacío; 0 meses imputados en las cuatro series
+data/processed/series_mediana.csv,gasohol_regular,Precio nacional mensual (mediana departamental) de gasohol_regular,numérica continua,S/ por galón,11.94 a 23.45 (observado),vacío; 0 meses imputados en las cuatro series
+data/processed/series_mediana.csv,glp,Precio nacional mensual (mediana departamental) de glp,numérica continua,S/ por galón,5.85 a 10.69 (observado),vacío; 0 meses imputados en las cuatro series
+data/processed/caracteristicas_<combustible>.csv,g0__y_t,Precio del mes t,numérica continua,S/ por galón,real; derivada de las columnas anteriores,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g0__y_l1,Precio rezagado 1 mes,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g0__y_l2,Precio rezagado 2 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__d1,Variación del precio en 1 mes (y_t − y_t−1),numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__d3,Variación en 3 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__d12,Variación en 12 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__mm3,Media móvil de 3 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__mm6,Media móvil de 6 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__vol6,Desviación estándar de las variaciones mensuales en 6 meses,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g1__mes_sin,"Seno del mes del año, sin(2πm/12)",numérica continua,adimensional,−1 a 1,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g1__mes_cos,Coseno del mes del año,numérica continua,adimensional,−1 a 1,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g2__brent,Brent,numérica continua,US$ por barril,real; derivada de las columnas anteriores,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g2__brent_l1,Brent rezagado 1 mes,numérica continua,US$ por barril,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g2__dbrent,Variación mensual del Brent,numérica continua,US$ por barril,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g2__tc,Tipo de cambio,numérica continua,S/ por US$,real; derivada de las columnas anteriores,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g2__tc_l1,Tipo de cambio rezagado 1 mes,numérica continua,S/ por US$,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g2__dtc,Variación mensual del tipo de cambio,numérica continua,S/ por US$,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g2__brentpen,Brent en soles por galón,numérica continua,S/ por galón,real; derivada de las columnas anteriores,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g2__brentpen_l1,Brent en soles rezagado 1 mes,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g2__dbrentpen,Variación mensual del Brent en soles,numérica continua,S/ por galón,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g3__gpr,Índice GPR,numérica continua,índice,real; derivada de las columnas anteriores,vacío (no hubo dato)
+data/processed/caracteristicas_<combustible>.csv,g3__gpr_l1,Índice GPR rezagado 1 mes,numérica continua,índice,real; derivada de las columnas anteriores,"vacío en los primeros meses, donde el rezago o la ventana no existe (hasta 12 meses en g1__d12)"
+data/processed/caracteristicas_<combustible>.csv,g3__int_<intervención>,"Indicadora de intervención de política según data/manual/intervenciones.csv (pandemia, ISC 2022, FEPC, nomenclatura, choque 2026; solo las que afectan al combustible)",binaria,—,0; 1,no aplica (0 fuera del periodo)
+resultados/pronosticos/pronosticos_OE3.csv,modelo,Modelo que generó el pronóstico,categórica,—,hibrido;lgbm;naive;sarima;sarimax;snaive;xgb,no aplica
+resultados/pronosticos/pronosticos_OE3.csv,origen,Último mes con información usado para pronosticar,fecha (AAAA-MM),mes,2024-11 a 2026-10,no aplica
+resultados/pronosticos/pronosticos_OE3.csv,h,Horizonte del pronóstico,entera,meses,1; 2; 3,no aplica
+resultados/pronosticos/pronosticos_OE3.csv,mes_objetivo,Mes pronosticado (origen + h),fecha (AAAA-MM),mes,2024-12 a 2026-11,no aplica
+resultados/pronosticos/pronosticos_OE3.csv,real,Precio observado en el mes objetivo,numérica continua,S/ por galón,7.02 a 26.16 (observado),no aplica
+resultados/pronosticos/pronosticos_OE3.csv,pronostico,Precio pronosticado,numérica continua,S/ por galón,6.59 a 29.01 (observado),no aplica
+resultados/pronosticos/pronosticos_OE3.csv,error,real − pronostico,numérica continua,S/ por galón,-5.74 a 11.18 (observado),no aplica
+resultados/pronosticos/pronosticos_OE3.csv,bloque,Bloque de la evaluación,categórica,—,validacion; prueba,no aplica
+resultados/pronosticos/pronosticos_OE3.csv,combustible,Combustible,categórica,—,diesel_b5_s50; gasohol_premium; gasohol_regular; glp,no aplica

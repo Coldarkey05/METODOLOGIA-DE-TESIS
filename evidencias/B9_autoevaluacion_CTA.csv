@@ -1,0 +1,9 @@
+eslabon,nombre,estado,evidencia,observacion
+E1,Pregunta y objetivos,Íntegro,Borrador cap. I (pregunta general y OE1–OE3); B4_diseno_experimental.md (hipótesis y criterios fijados antes de la prueba),—
+E2,Fuente y dato crudo,Íntegro,data/raw/ (86 archivos); data/raw/manifiesto_descargas.json; commit d612025,Fuentes oficiales con URL de origen
+E3,Recolección e integridad,Íntegro,B3_hashes_crudos.txt (86 de 86 coinciden con el manifiesto); B3_ficha_recoleccion.md,"Riesgo declarado: el notebook 01 sobrescribe BCRP, EIA y GPR si hay internet; reproducir.sh no lo ejecuta y comprueba los hashes"
+E4,Procesamiento,Íntegro,B5_preparar_analizar.py (pasos 1–3); B5_bitacora.csv; datos/procesados/B5_datos_procesados.csv,"La serie regenerada desde el crudo coincide exactamente (diferencia máxima 0,000000) con data/processed/series_mediana.csv"
+E5,Análisis y modelos,Parcial,03_modelado_evaluacion.ipynb; resultados/tablas/registro_configuracion_modelos.json; B4_ejecucion_limpia.md,Una sola semilla; la re-estimación desde cero está documentada en B4_ejecucion_limpia.md
+E6,Resultados,Íntegro,resultados/pronosticos/pronosticos_OE3.csv; resultados/tablas/tabla_OE3_*.csv; B5_resultados.csv; B5_sensibilidad.csv,Cada cifra del borrador sale de estas tablas
+E7,Figuras,Íntegro,B6_generar_figuras.py; B6_fig1.png; B6_fig2.png; B6_trazabilidad.csv,Las figuras del borrador (resultados/figuras/) se generan en los notebooks 02 y 03
+E8,Afirmaciones y conclusiones,Parcial,B7_matriz_objetivo_hallazgo.csv; B7_discusion_conclusiones.md,"Las afirmaciones del OE1 y el OE2 dependen de pruebas con baja potencia, y así se declara; el borrador aún tiene tres marcadores [COMPLETAR]"

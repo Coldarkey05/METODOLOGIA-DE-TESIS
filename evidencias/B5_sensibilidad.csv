@@ -1,0 +1,25 @@
+escenario,decision,comparacion,h,razon_perdida_hibrido_ref,IC95_inf,IC95_sup,hibrido_mejor,conclusion_cambia
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs Naive,1,1.165361232862369,1.0215192515586295,1.411067054352651,False,False
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs Naive,2,1.0808270190389504,0.9911544704028172,1.2108036726859648,False,False
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs Naive,3,1.2378725402733506,1.0759282055054293,1.6101208690686857,False,False
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs ARIMA,1,1.2185504412275279,1.099409112458138,1.482260666575105,False,False
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs ARIMA,2,1.1113758709789945,1.0317539223688417,1.275800276516659,False,False
+S0 principal,mediana de todos los departamentos; pérdida absoluta,Híbrido vs ARIMA,3,1.0830693767485993,1.010049584687185,1.2215575564321695,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs Naive,1,1.160040899097094,1.0195202420555216,1.405239575518378,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs Naive,2,1.0811963513559242,0.9936407075682903,1.2087995411030716,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs Naive,3,1.2311671827219612,1.0702697940639638,1.5901399428690854,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs ARIMA,1,1.2121523277845077,1.0936071534436858,1.4763165785221724,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs ARIMA,2,1.1097746673394413,1.0309327057307098,1.2726589960743488,False,False
+S1 depuración alternativa,valor observado = mediana excluyendo departamentos con bandera de anomalía,Híbrido vs ARIMA,3,1.0795430796386971,1.006064449025034,1.2162986971616034,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs Naive,1,1.1340191449007386,0.979350665623634,1.7257767273419375,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs Naive,2,1.2353571659601308,1.0689890798776893,1.8441238756011011,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs Naive,3,1.3489710490048064,1.1523469282197185,2.3006500341359977,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs ARIMA,1,1.1719293466241527,1.0750048657271432,1.554954580264478,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs ARIMA,2,1.139340700597391,1.0252320475678771,1.4476060235240065,False,False
+S2 pérdida cuadrática,error cuadrático en lugar de absoluto,Híbrido vs ARIMA,3,1.1515324314453963,1.0399959196635948,1.3712899861190393,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs Naive,1,1.0879673778920065,,,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs Naive,2,1.04830111082705,,,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs Naive,3,1.1887730145195499,,,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs ARIMA,1,1.1293047011848802,,,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs ARIMA,2,1.0849491432236782,,,False,False
+S3 serie con la media,media departamental y modelos re-estimados (notebook 03); sin IC porque solo se guardó el MASE,Híbrido vs ARIMA,3,1.065148239787809,,,False,False
